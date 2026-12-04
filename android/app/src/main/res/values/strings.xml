@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Mandi Khata</string>
+    <string name="title_activity_main">Mandi Khata</string>
+    <string name="package_name">pk.mandikhata.app</string>
+    <string name="custom_url_scheme">pk.mandikhata.app</string>
+</resources>
